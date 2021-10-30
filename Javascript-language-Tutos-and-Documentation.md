@@ -1,0 +1,1 @@
+This section includes Javascript language tips, special features highlights and documentation references.
